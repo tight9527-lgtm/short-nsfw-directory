@@ -1,0 +1,8 @@
+node_modules/
+.next/
+out/
+data/
+public/generated/
+*.log
+.DS_Store
+.env*.local
